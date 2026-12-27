@@ -1,0 +1,7 @@
+{
+  "name": "explain-before-yes",
+  "version": "0.1.0",
+  "description": "Before Claude deletes files or throws away unsaved work, tells you in plain words what will really happen.",
+  "license": "MIT",
+  "keywords": ["beginners", "safety", "permissions", "plain-language"]
+}

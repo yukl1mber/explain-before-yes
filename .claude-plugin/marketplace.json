@@ -1,0 +1,12 @@
+{
+  "name": "explain-before-yes",
+  "description": "Explains what Claude is about to delete, in plain words, before you click yes.",
+  "owner": { "name": "yukl1mber" },
+  "plugins": [
+    {
+      "name": "explain-before-yes",
+      "source": "./",
+      "description": "Before Claude deletes files or throws away unsaved work, tells you in plain words what will really happen."
+    }
+  ]
+}
